@@ -1,5 +1,8 @@
 # Changelog
 
+## Version 1.21.0
+- Updated newt version to 1.21.0
+
 ## Version 1.20.1
 - Updated newt version to 1.20.1
 
